@@ -6,7 +6,7 @@ image:
 date: 2026-12-11 09:00:00 +0500
 permalink: /posts/exchange-server-zday/
 description: "Что делать после CVE-2026-145693: когда переносить почту в Exchange Online и как убрать прямую публикацию OWA, если Exchange остаётся локально."
-categories: [Microsoft 365, Security]
+categories: [Microsoft, Security]
 tags: [exchange server, exchange online, entra private access]
 ---
 
