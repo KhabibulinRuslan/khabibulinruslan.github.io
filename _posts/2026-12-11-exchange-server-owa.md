@@ -1,7 +1,10 @@
 ---
-title: "Exchange Server и OWA: что делать после очередного zero-day?"
+title: "Exchange Server: что делать после очередного zero-day?"
+image:
+  path: /assets/img/exchange-zday.png
+  alt: "Exchange Server: снова Zero Day"
 date: 2026-12-11 09:00:00 +0500
-permalink: /posts/exchange-server-owa/
+permalink: /posts/exchange-server-zday/
 description: "Что делать после CVE-2026-145693: когда переносить почту в Exchange Online и как убрать прямую публикацию OWA, если Exchange остаётся локально."
 categories: [Microsoft 365, Security]
 tags: [exchange server, exchange online, entra private access]
