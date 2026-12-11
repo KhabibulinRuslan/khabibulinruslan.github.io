@@ -4,7 +4,7 @@ date: 2026-12-11 09:00:00 +0500
 permalink: /posts/exchange-server-owa/
 description: "Что делать после CVE-2026-145693: когда переносить почту в Exchange Online и как убрать прямую публикацию OWA, если Exchange остаётся локально."
 categories: [Microsoft 365, Security]
-tags: [exchange, owa, exchange online, entra private access]
+tags: [exchange server, exchange online, entra private access]
 ---
 
 Очередной zero-day в Exchange Server. И снова OWA. Первое действие понятно: проверить, что временная защита применена. Но после этого я бы вернулся к двум вопросам: **где мы держим почтовые ящики и зачем OWA доступен из интернета?**
