@@ -8,7 +8,6 @@ permalink: /posts/shadow-ai/
 description: "Как обнаруживать AI-агентов и управлять их идентичностью, доступом, данными и действиями."
 categories: [Microsoft, Microsoft 365, Security]
 tags: [shadow ai, entra id, agent 365]
-published: true
 ---
 
 **"Нельзя в слепую верить тому что делает AI, ведь мы не знаем что происходит внутри..."**
