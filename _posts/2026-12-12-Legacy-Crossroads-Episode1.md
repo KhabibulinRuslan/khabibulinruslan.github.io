@@ -1,6 +1,6 @@
 ---
 title: "Legacy на развилке. Выпуск 1: что мы не имеем права сломать?"
-date: 2026-12-1 18:00:00 +0500
+date: 2026-12-12 12:00:00 +0500
 permalink: /posts/Legacy-Crossroads-Episode1/
 description: "Модернизация ИТ в условиях неопределенности"
 categories: [Legacy на развилке]
