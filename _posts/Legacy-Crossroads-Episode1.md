@@ -1,8 +1,5 @@
 ---
 title: "Legacy на развилке. Выпуск 1: что мы не имеем права сломать?"
-#image:
- # path: /assets/img/shadow-ai-2511.png
- # alt: "Shadow AI: Как вернуть контроль?"
 date: 2026-12-1 18:00:00 +0500
 permalink: /posts/Legacy-Crossroads-Episode1/
 description: "Модернизация ИТ в условиях неопределенности"
